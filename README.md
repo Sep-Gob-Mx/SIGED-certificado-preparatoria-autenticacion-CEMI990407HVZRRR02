@@ -1,0 +1,2 @@
+# SIGED-certificado-preparatoria-autenticacion-CEMI990407HVZRRR02
+CEMI990407HVZRRR02
